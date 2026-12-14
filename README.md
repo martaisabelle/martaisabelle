@@ -12,6 +12,6 @@ I'm currently building [Fretline](https://github.com/martaisabelle/fretline), a 
 ## Day to day
 
 React, TypeScript, Node.js, PostgreSQL, Docker, Git.
-Portuguese (native), English and Spanish (advanced), Japanese (basic to intermediate).
+Portuguese (native), English (fluent), Spanish (advanced), Japanese (basic to intermediate).
 
 [LinkedIn](https://www.linkedin.com/in/martaisabelle/) · [Portfolio](https://martaisabelle.vercel.app/)
